@@ -37,15 +37,15 @@ Never fall back to system Arial/Roboto/Inter defaults. Bundle local `.woff2` fil
 Raw screen recordings must feel **native** to the poster world and match its tempo—never paste an uncropped, mismatched browser window onto a flat background:
 
 1. **Theme & Viewport Alignment Before Capture:**
-   - Switch the live product/app to match the film's polarity (`dark` mode `#070B14`/`#06120B` or clean high-contrast light matching `--paper`), zoom the UI (`115%–130%`) so buttons and numbers read effortlessly, and crop out browser tabs, address bars, bookmarks, and OS taskbars.
-   - If using previously captured clips whose background clashes slightly with `--ink`, crop tightly to the active app surface and apply subtle tonal harmonization inside `.cam video` (`contrast`, `saturate`, optional `hue-rotate` or subtle tint vignette) **without** altering real numbers, hashes, or UI readability.
-2. **Hard-Framed Bezel & Kinetic Entrance:**
-   - Mount every clip inside `.shot > .view > .cam > video` (`1920x1080` stage, `overflow: hidden`), animating **only** `x`, `y`, and `scale` with GSAP—never stretch or letterbox.
-   - Style `.view` with a crisp `4px solid var(--ink)` border, hard offset shadow (`22px 22px 0 var(--accent)` on paper/ink plates, or `var(--ink)` on accent plates), and a `1px` inner rim highlight so footage locks cleanly into the graphic layout.
-   - Give `.view` an energetic entrance on cut (`clip-path` wipe or `expo.out` slide + snap scale over `0.22s–0.32s`) synced to a `whoosh-short` or `shutter-hit` cue so the footage enters with the same punch as the headlines.
-3. **Action-Matched Camera Choreography:**
-   - Reframe dynamically (`1.08x–1.68x`) onto the exact UI action (button press -> confirmation -> live balance/CLI output) with smooth `sine.inOut` drift while reading, and rapid `1.42x–1.62x` macro crops during the end recap.
-   - **Zero faked product data:** Every screen, balance, transaction, and CLI output must be real and verified.
+   - Switch the live product/app to match the film's polarity (`dark` mode `#070B14`/`#06120B` or clean high-contrast light matching `--paper`), capture at plate-matched dimensions (e.g. `1280x920` or `1160x920` for split `.view` plates; `1920x1080` for full-bleed acts), and crop out browser tabs, address bars, bookmarks, and OS taskbars.
+   - Trim playback offsets so pre-sync `"Loading..."` spinners or stale/failed rows never appear; start cleanly on settled `HardFinal` states.
+2. **Hard-Framed Bezel & Kinetic Entrance (`object-fit: contain`):**
+   - Mount every clip inside `.shot > .view > .cam > video` with `object-fit: contain; object-position: center;` (zero cropped modals, headers, sidebars, or table columns) and keep GSAP scale subtle (`1.00x`–`1.08x` on UI plates) so 100% of every button and proof stays inside `.view`.
+   - When using a `1920x1080` full-bleed UI shot with a bottom `.band` (e.g. `132px`–`178px`), size the video container above the band (`height: calc(100% - bandHeight)`) so no table rows are covered.
+   - Style `.view` with a crisp `4px solid var(--ink)` border, hard offset shadow (`22px 22px 0 var(--accent)` on paper/ink plates, or `var(--ink)` on accent plates), and a `clip-path` wipe or `expo.out` entrance synced to a `whoosh-short` or `shutter-hit` cue.
+3. **Live Execution & 100-Proof Cascade Templates:**
+   - Record real live transactions executing end-to-end on camera (never fake mocks), followed by settled wallet `Activity` & `Holdings` and our own Explorer `/scan` proofs (zero strangers' network noise).
+   - For high-throughput stress tests, pair `50–100` real `/scan?query=<tx_id>` `HardFinal` proof cards into a `~5.6s` rapid-fire cascade (`50` paired cuts `TX 001–002`..`TX 099–100`, `0` black frames) alongside the `8`-plate macro recap template.
 
 ## 4. Beat-Locked Story Arc & Audio Lanes
 
