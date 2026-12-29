@@ -37,7 +37,7 @@ All templates share the same `1920×1080` `30 fps` `129 BPM` precision, local `.
 
 - [`examples/haw-wallet-launch-v3.mp4`](examples/haw-wallet-launch-v3.mp4) **(Classic Flame Orange Poster):** `46.5s` (`1920×1080`, `30 fps`, `129 BPM`, `-16.1 LUFS`), `76,396,770` bytes, `SHA-256: AB3085CC043DD6D5F8F2EC2C6F79B20746DBFB6F5BCC99CBCDF5D82B06706801`.
 - [`examples/retium-testnet-blast-v2.mp4`](examples/retium-testnet-blast-v2.mp4) **(Pure Emerald + 4 Live Executions + 100-TX Rapid Cascade):** `46.500s` (`1,395` frames), `1920×1080`, `30 fps` CFR, `129 BPM`, `-16.3 LUFS` / `-1.5 dBFS` true peak, `0` black frames, `49,468,959` bytes, `SHA-256: C8DE500F6A7DC88705785939D2D602F6312B627FCC3325B754BF11D8B47423FB`. Passed 9-point independent frame-by-frame & word-by-word QA audit.
-- [`examples/haw-wallet-kinetic-v2.mp4`](examples/haw-wallet-kinetic-v2.mp4) **(Editorial Split Launch Video):** `17.500s` (`525` frames), `1920×1080`, `30 fps`, `-14.4 LUFS` / `-1.0 dBFS` true peak, `0` black frames, `3,409,646` bytes, `SHA-256: 190D086850ADAB1B3B2DACF6FE031FF6A113A2D294B83386D355D3F26197B9EA`. Warm Raw Linen / Deep Forest / Terracotta split-screen editorial design with zero black-and-white AI slides.
+- [`examples/haw-wallet-kinetic-v2.mp4`](examples/haw-wallet-kinetic-v2.mp4) **(Editorial Split Launch Video):** `17.500s` (`525` frames), `1920×1080`, `30 fps`, `-14.4 LUFS` / `-1.0 dBFS` true peak, `0` black frames, `5,613,240` bytes, `SHA-256: CCBC8655DB7CF8798AA0DFC8C9E26A2D5826BCB3189CB8096A574BECCF557A8B`. Warm Raw Linen / Deep Forest / Terracotta split-screen editorial design with zero black-and-white AI slides.
 
 ## How to Use
 
