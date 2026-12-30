@@ -33,7 +33,8 @@ When showcasing high-throughput or multi-hundred transaction stress tests:
 
 Before rendering, audit a beat-by-beat table mapping every scene/shot's visible text to what is actually shown inside `.view` at that exact timestamp:
 - Verify `.stamp` / badge box widths (`width: auto; padding`) so text like `HARD_FINAL` never clips across borders.
-- Keep scene index badges (`01`..`08`) 1:1 with the endcard index, and verify every counter/number (`COUNT 11 ON-CHAIN.`, `0.24 RTM`, `NONCE 39`) matches the exact UI state on screen.
+- Verify **Display Punctuation**: zero trailing periods (`.`) on short display words, stacked headlines, or short sentences (e.g. `SETTLED` / `LIVE`, never `SETTLED.` / `LIVE.`); numeric index markers (`01.`, `02.`, `1.`, `2.`) may keep periods.
+- Keep scene index badges (`01`..`08`) 1:1 with the endcard index, and verify every counter/number (`COUNT 11 ON-CHAIN`, `0.24 RTM`, `NONCE 39`) matches the exact UI state on screen.
 
 ## 5. Mandatory Frame-Fit QA Gate (Before Delivery)
 

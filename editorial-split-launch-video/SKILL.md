@@ -19,7 +19,7 @@ Before authoring, read [references/editorial-split-blueprint.md](references/edit
   - Deep Ink (`#111311`) reserved strictly for crisp typography, icons, and small graphic accents.
 - **No upper or bottom framing lines:** Never add top/bottom progress bars, horizontal divider rules (`<hr>` or thin rule lines under headings/logos), or bordered top/bottom ticker strips around a center headline.
 - **No URL text on the end card (unless explicitly requested):** Close with a clean asymmetric lockup of the framed brand mark, wordmark, and 1–2 short capability pills so the publisher can put links in the post caption.
-- **No generic AI tropes:** Avoid purple/cyan neon glows, gradients, drop shadows, floating browser mockups, trailing periods on display headlines, and static `1.5s+` dead holds.
+- **No generic AI tropes:** Avoid purple/cyan neon glows, gradients, drop shadows, floating browser mockups, trailing periods (`.`) on short display words, stacked headlines, or short sentences (numeric index markers like `01.`, `02.`, `1.`, `2.` may keep periods), and static `1.5s+` dead holds.
 - **Editorial typography & tactility:** Pair geometric grotesque headlines (`Plus Jakarta Sans` 700, tight negative tracking) with monospace metadata (`IBM Plex Mono` 600, `>= 28px`) and optional variable-axis motion (`Roboto Flex Variable`). Add tactile depth with giant low-opacity background numerals, stepped `12fps` ASCII glyph grids, and WebGL monochrome halftone dot fields.
 
 ## 2. End-to-End 7-Beat Production Workflow

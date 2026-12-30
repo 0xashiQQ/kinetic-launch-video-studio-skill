@@ -31,6 +31,7 @@ Never fall back to system Arial/Roboto/Inter defaults. Bundle local `.woff2` fil
 - **Terminal Metadata & Counters:** `DM Mono` 500 or `JetBrains Mono` 500 (`letter-spacing: 0.09em`, uppercase) for chapter slugs (`01`..`08`), stats, and issue tags.
 - **Surface Tactility:** Subtle grain overlay (`opacity: 0.45–0.50`), radial halftone dot fields, corner registration crosshairs (`.reg`), hairline rules, `4px` hard borders, and hard offset shadows (`20px 20px 0 var(--accent)`).
 - **Edge-Fit Discipline:** Keep `4`-line `.exp` headlines inside narrow split panels (`~640px` wide) at `<= 94px` and inspect full-resolution PNG/MP4 frames so zero letters clip or touch borders.
+- **Display Punctuation Rule:** Never place trailing periods (`.`) on short display words, stacked headlines, or short sentences (e.g. `YOUR KEYS` / `ONE TAP`, never `YOUR KEYS.` / `ONE TAP.`). Numeric index markers (`01.`, `02.`, `03.`, `1.`, `2.`, `3.`) may keep periods.
 
 ## 3. Making Real Footage Fit the Video Style & Hype (Mandatory)
 

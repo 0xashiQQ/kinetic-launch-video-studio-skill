@@ -18,6 +18,7 @@ Before authoring, read [references/poster-css-and-beat-templates.md](references/
   - Human accent: `Instrument Serif` Italic (`line-height: 0.84`, tight tracking).
   - Metadata & index slugs: `DM Mono` 500 (`letter-spacing: 0.09em`, uppercase).
 - **Tactile print ornaments:** Subtle tiled film grain (`opacity: 0.5`), radial halftone dot fields, corner registration crosshairs (`.reg`), top issue slug (`PRODUCT — ISSUE 01`), rotated stamp badges, `4px` hard borders, and `22px 22px 0` hard offset shadows.
+- **Display Punctuation Rule:** Never place trailing periods (`.`) on short display words, stacked headlines, or short sentences (e.g. `YOUR KEYS` / `CREATE` / `SEND`, never `YOUR KEYS.` / `CREATE.` / `SEND.`). Numeric index markers (`01.`, `02.`, `03.`, `1.`, `2.`, `3.`) may keep periods.
 
 ## 2. Beat-Locked Story Arc & Pacing
 
